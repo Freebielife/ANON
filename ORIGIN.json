@@ -1,7 +1,7 @@
 {
-  "origin": "https://github.com/Freebielife/Ludoman",
-  "sourceCommit": "1d493eecaf88890d2278b8cc9d7bec2e0f8db882",
-  "engineVersion": "1.2.0",
-  "copiedAt": "2026-11-22",
-  "mode": "Independent local source snapshot; no upstream runtime dependency"
+  "origin": "https://github.com/Freebielife/TON-Observatory-Template",
+  "sourceCommit": "4a9c91d",
+  "engineVersion": "1.3.0",
+  "generatedAt": "2026-11-27",
+  "mode": "Independent ANON observatory; local generated source, no runtime template dependency"
 }
